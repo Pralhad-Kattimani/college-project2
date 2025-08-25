@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+body{
+    background-image: url('index_img4.jpg');
+    background-size: cover;
+   
+}
+
+header{
+    height: 85px;
+    display:flex;
+    background-color: #E3E6F3;
+    border-radius: 0cap;
+    font-style: bold;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    font-style: normal;
+    font-size: 1.0rem;
+    
+
+}
+header nav{
+    margin-left: 830px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+  
+}
+
+nav li{
+    list-style: none;
+    padding: 0 20px;
+}   
+
+nav li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 580;
+    color: #1a1a1a;
+}
+nav img{
+    width: 40px;
+    height: 40px;
+    block-size: cover;
+ 
+}
+section{
+     margin-top: 100px;
+}/* form style*/
+/*
+    form{
+        border-radius: 15px;
+    margin-left: 600px;
+    height: 400px;
+    width: 300px;
+    margin-top: 10px;
+    display: flex;
+    border: 2px solid black;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: bisque;
+    box-shadow: 6px 6px 16px rgba(0, 0, 0, 0.9); 
+   
+    }
+form input
+{
+    width: 200px;
+}
+  
+form label {
+    display: flex;
+    margin-top: 2px;
+    margin-bottom: 1px;
+    
+}
+*/
+
+form { 
+    margin-right: 500px;
+    margin-left: 630px  ;
+    margin-top: 40px;
+    height: 400px;
+    width: 300px;
+    background-color: bisque;
+    border: 2px solid black;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); 
+border-radius: 15px;
+justify-content: space-evenly;
+}
+
+form input{
+    width: 200px;
+    border-radius: 15px;
+    
+}
+
+ 
+input:hover{
+    transform: scale(1.1);
+
+}
+
+label{
+    color:xrgb(0, 0, 0) ;
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-evenly;
+    font-weight: bold;
+}
+button[type="submit"] {
+    font-size: 1rem;
+    padding: 10px 20px;
+    background-color: #4CAF50;  /* Green background */
+    color: white;
+    border: none;
+    border-radius: 10px;  /* Rounded corners */
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;  /* Smooth transition for size and color */
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #45a049;  /* Slightly darker green on hover */
+    transform: scale(1.1);  /* Enlarge the button by 10% on hover */
+  }
+  
